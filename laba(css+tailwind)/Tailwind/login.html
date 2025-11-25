@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fated Login</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        main: "#FF5F5F",
+                        accent: "#FF7A7A",
+                    },
+                    fontFamily: {
+                        lato: ["Lato", "sans-serif"],
+                        cherry: ["'Cherry Bomb One'", "cursive"],
+                    },
+                },
+            },
+        };
+    </script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&family=Cherry+Bomb+One&display=swap" rel="stylesheet">
+</head>
+
+<body class="bg-main font-lato">
+<div class="w-full min-h-screen flex flex-col items-center px-5 py-10">
+
+    <img src="../image/icon.png"
+         alt="Logo"
+         class="w-[150px] mt-[70px] mb-[30px] max-[430px]:w-[130px]" />
+
+    <h1 class="font-cherry text-[45px] text-white tracking-[2px] mb-[80px] max-[430px]:text-[38px]">
+        FATED
+    </h1>
+
+    <div class="w-full max-w-[300px] flex justify-between mb-[30px]">
+        <button
+                class="w-[48%] h-[36px] rounded-md text-[12px] font-bold uppercase bg-white text-main">
+            Login
+        </button>
+
+        <button
+                class="w-[48%] h-[36px] rounded-md text-[12px] font-bold uppercase bg-accent text-white">
+            Register
+        </button>
+    </div>
+
+    <div class="w-full max-w-[300px] flex flex-col gap-[14px] mb-[10px]">
+        <input
+                type="text"
+                placeholder="user name"
+                class="h-[48px] rounded-md text-center text-[16px] text-gray-800 outline-none"
+        />
+
+        <input
+                type="password"
+                placeholder="password"
+                class="h-[48px] rounded-md text-center text-[16px] text-gray-800 outline-none"
+        />
+    </div>
+
+    <a href="#"
+       class="text-[10px] text-white w-full max-w-[300px] text-right mb-[40px]">
+        FORGOT PASSWORD?
+    </a>
+
+    <button
+            class="w-full max-w-[300px] h-[50px] bg-white text-main rounded-md
+             text-[18px] font-black uppercase mb-[35px]
+             max-[430px]:text-[16px]">
+        Login
+    </button>
+
+    <p class="text-[12px] text-white text-center">
+        DON'T HAVE AN ACCOUNT?
+        <a href="#" class="font-bold text-white">REGISTER</a>
+    </p>
+</div>
+</body>
+</html>
