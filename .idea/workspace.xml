@@ -5,28 +5,42 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="dfaa7ce0-1d89-4159-a917-76696c114c83" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/laba(css+tailwind)/.idea/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/laba(css+tailwind)/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/laba(css+tailwind)/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/laba(css+tailwind)/HTML+CSS/fated.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/laba(css+tailwind)/HTML+CSS/index.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/laba(css+tailwind)/HTML+CSS/login.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/laba(css+tailwind)/HTML+CSS/style.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/laba(css+tailwind)/Tailwind/chat.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/laba(css+tailwind)/Tailwind/login.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/laba(css+tailwind)/image/icon.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/laba4-laba5/vue-lab/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/laba4-laba5/vue-lab/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/laba4-laba5/vue-lab/src/components/OnboardingCard.vue" beforeDir="false" afterPath="$PROJECT_DIR$/laba4-laba5/vue-lab/src/components/OnboardingCard.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/laba4-laba5/vue-lab/src/router/index.ts" beforeDir="false" afterPath="$PROJECT_DIR$/laba4-laba5/vue-lab/src/router/index.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/laba4-laba5/vue-lab/src/views/ChatIntroView.vue" beforeDir="false" afterPath="$PROJECT_DIR$/laba4-laba5/vue-lab/src/views/ChatIntroView.vue" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Vue Composition API Component" />
+      </list>
+    </option>
+  </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 1
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Mariia2907&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/Mariia2907/web.git",
+    "accountId": "2b5395ce-1525-4f34-81f7-6a3a708414bd"
+  }
 }]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1
+}</component>
   <component name="ProjectId" id="35y8H6wve8brUJsQOH4UqbWVTDt" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -39,17 +53,24 @@
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
     "git-widget-placeholder": "main",
-    "last_opened_file_path": "C:/Users/дом/WebstormProjects/WEB",
+    "last_opened_file_path": "C:/Users/дом/WebstormProjects/WEB/laba4-laba5/vue-lab/src/assets",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
+    "ts.external.directory.path": "C:\\Users\\дом\\WebstormProjects\\WEB\\laba4-laba5\\vue-lab\\node_modules\\typescript\\lib",
     "vue.rearranger.settings.migration": "true"
+  },
+  "keyToStringList": {
+    "vue.recent.templates": [
+      "Vue Composition API Component"
+    ]
   }
 }]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\дом\WebstormProjects\WEB\laba4-laba5\vue-lab\src\assets" />
       <recent name="C:\Users\дом\WebstormProjects\WEB" />
     </key>
   </component>
@@ -67,7 +88,8 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1764070859496</updated>
-      <workItem from="1764070860655" duration="2489000" />
+      <workItem from="1764070860655" duration="4442000" />
+      <workItem from="1764855436233" duration="1144000" />
     </task>
     <servers />
   </component>

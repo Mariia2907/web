@@ -6,7 +6,7 @@ import image2 from '@/assets/chat.png'
 const router = useRouter()
 
 const handleNext = () => {
-  router.push('/')
+  router.push('/match')
 }
 
 const handleSkip = () => {

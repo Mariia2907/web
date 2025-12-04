@@ -38,6 +38,16 @@ const router = createRouter({
       path: '/chat',
       name: 'chat-intro',
       component: () => import('../views/ChatIntroView.vue')
+    },
+    {
+      path: '/match',
+      name: 'match',
+      component: () => import('../views/MatchView.vue')
+    },
+    {
+      path: '/register',
+      name: 'register',
+      component: () => import('../views/RegisterView.vue')
     }
   ]
 })

@@ -15,8 +15,12 @@ const emit = defineEmits<{
 <template>
   <div class="w-full min-h-screen bg-white font-sans flex flex-col items-center justify-start px-5 pt-10 pb-10">
 
-    <div class="w-full max-w-[350px] mt-10 mb-6">
-      <img :src="imageSrc" :alt="title" class="w-full h-auto">
+    <div class="w-full max-w-[350px] h-[300px] mt-10 mb-[60px] flex items-center justify-center overflow-hidden">
+      <img
+        :src="imageSrc"
+        :alt="title"
+        class="w-full h-full object-contain"
+      >
     </div>
 
     <h2 class="
@@ -27,7 +31,7 @@ const emit = defineEmits<{
       px-5 py-3
       rounded-md
       text-center
-      mt-[50px] mb-[30px]
+      mb-[30px]
       max-w-full w-fit
     ">
       {{ title }}
